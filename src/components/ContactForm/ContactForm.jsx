@@ -1,9 +1,10 @@
-import React from 'react'
+import React from "react";
 import styles from "./Contact.module.css";
 import Button from '../Button/Button';
 import { MdMessage } from "react-icons/md";
 import { FaPhoneAlt } from "react-icons/fa";
 import { HiMail } from "react-icons/hi";
+
 
 const ContactForm = () => {
   return (
